@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "finance-flow",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "users & transactions",
+      "database_id": "134cd0a9-a729-44f5-abbe-852cf155ae47"
+    }
+  ]
+}
